@@ -1,0 +1,90 @@
+[
+  {
+    "model": "gemma4:12b",
+    "prompt_label": "code",
+    "eval_count": 512,
+    "eval_duration_s": 14.823523,
+    "tokens_per_second": 34.53969747947232,
+    "gpu_mem_used_mb": 8260,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 49,
+    "prompt_eval_duration_s": 0.107556
+  },
+  {
+    "model": "gemma4:12b",
+    "prompt_label": "reasoning",
+    "eval_count": 512,
+    "eval_duration_s": 14.805945,
+    "tokens_per_second": 34.58070389968354,
+    "gpu_mem_used_mb": 8262,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 68,
+    "prompt_eval_duration_s": 0.121247
+  },
+  {
+    "model": "gemma4:12b",
+    "prompt_label": "narrative",
+    "eval_count": 512,
+    "eval_duration_s": 14.84675,
+    "tokens_per_second": 34.48566184518497,
+    "gpu_mem_used_mb": 8262,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 51,
+    "prompt_eval_duration_s": 0.109054
+  },
+  {
+    "model": "gemma4:12b",
+    "prompt_label": "factual",
+    "eval_count": 512,
+    "eval_duration_s": 14.840647,
+    "tokens_per_second": 34.499843571510056,
+    "gpu_mem_used_mb": 8262,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 44,
+    "prompt_eval_duration_s": 0.105346
+  },
+  {
+    "model": "pierreprudh/gemma4-12b-mtp",
+    "prompt_label": "code",
+    "eval_count": 512,
+    "eval_duration_s": 8.870787,
+    "tokens_per_second": 57.717539604997846,
+    "gpu_mem_used_mb": 8166,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 49,
+    "prompt_eval_duration_s": 0.094577
+  },
+  {
+    "model": "pierreprudh/gemma4-12b-mtp",
+    "prompt_label": "reasoning",
+    "eval_count": 512,
+    "eval_duration_s": 7.528398,
+    "tokens_per_second": 68.00915679537665,
+    "gpu_mem_used_mb": 8166,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 68,
+    "prompt_eval_duration_s": 0.107109
+  },
+  {
+    "model": "pierreprudh/gemma4-12b-mtp",
+    "prompt_label": "narrative",
+    "eval_count": 512,
+    "eval_duration_s": 11.86334,
+    "tokens_per_second": 43.158166249976816,
+    "gpu_mem_used_mb": 8166,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 51,
+    "prompt_eval_duration_s": 0.095754
+  },
+  {
+    "model": "pierreprudh/gemma4-12b-mtp",
+    "prompt_label": "factual",
+    "eval_count": 512,
+    "eval_duration_s": 9.340174,
+    "tokens_per_second": 54.816965936608895,
+    "gpu_mem_used_mb": 8168,
+    "gpu_mem_total_mb": 12288,
+    "prompt_eval_count": 44,
+    "prompt_eval_duration_s": 0.090323
+  }
+]

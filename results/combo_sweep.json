@@ -1,0 +1,32 @@
+{
+  "8t": {
+    "code": 74.8,
+    "reasoning": 72.6,
+    "narrative": 63.9,
+    "factual": 69.9
+  },
+  "8t+swa": {
+    "code": 78.4,
+    "reasoning": 77.0,
+    "narrative": 59.6,
+    "factual": 72.2
+  },
+  "8t+ctx2k": {
+    "code": 76.0,
+    "reasoning": 71.0,
+    "narrative": 64.0,
+    "factual": 70.8
+  },
+  "8t+swa+ctx2k": {
+    "code": 79.2,
+    "reasoning": 76.4,
+    "narrative": 61.2,
+    "factual": 73.9
+  },
+  "8t+swa+ctx4k": {
+    "code": 79.7,
+    "reasoning": 75.7,
+    "narrative": 60.2,
+    "factual": 73.1
+  }
+}

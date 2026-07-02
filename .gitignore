@@ -1,0 +1,24 @@
+# Models (large GGUF files — download separately, see README)
+models/
+
+# llama.cpp source & build (clone separately, see README)
+llama.cpp/
+
+# Python virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
